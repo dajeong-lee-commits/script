@@ -1,0 +1,77 @@
+@charset "utf=8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.list .item {
+    width: 500px;
+    border: 1px solid black;
+    margin: 30px;
+}
+
+.list .item .image_box {
+    width: 100%;
+    height: 500px;
+}
+
+.list .item .image_box img {
+    width : 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.list .item p {
+    padding: 20px 0;
+    text-align: center;
+    font-size: 20px;
+}
+
+.list .item:first-child { 
+    transform: scaleX(2); /* X는 가로로 늘어남 */
+}
+
+.list .item:nth-child(2) .image_box {
+    overflow: hidden;/* 피그마 넘침 콘텐츠 숨기기와 동일 */
+}
+
+.list .item:nth-child(2) .image_box img {
+    transform: scaleY(2);
+}
+
+.list .item:nth-child(3) .image_box {
+    overflow: hidden;
+}
+
+.list .item:nth-child(3) .image_box img {
+    transform: scale(2);
+}
+
+.list .item:nth-child(4) .image_box {
+    overflow: hidden;
+}
+
+.list .item:nth-child(4) .image_box img {
+    transition: all 1s; /* transition을 어디 배치하느냐에 따라 마우스 해제시 부드럽게 움직임이 달라짐 */
+}
+.list .item:nth-child(4) .image_box img:hover { /* hover는 마우스를 갖다되면 확대됨 */
+    transform: scale(1.5);
+
+}
+
+
+
+
+
+

@@ -1,0 +1,291 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.section-01 {
+    background-color: rgb(255, 240, 193);
+    padding: 160px 0;
+}
+
+.section-01 .inner {
+    max-width: 1440px;
+    width: calc(100% - 30px);
+    margin: 0 auto;
+}
+
+.section-01 .inner h2 {
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.section-01 .inner .list {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.section-01 .inner .list .item {
+    width: 24%;
+}
+
+.section-01 .inner .list .item a .image {
+    width: 100%;
+    height: 400px;
+
+}
+
+.section-01 .inner .list .item a .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.section-02 {
+    background-color: rgb(255, 207, 215);
+}
+
+.section-02 .inner {
+    max-width: 1440px;
+    width: calc(100% - 30px);
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+}
+
+.section-02 .inner .item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-02 .inner .item .image {
+    width: 626px;
+    height: 500px;
+}
+
+.section-02 .inner .item .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.section-02 .inner .item .text {
+    flex-shrink: 0;
+    /* 숫자가 커질수록 확대크기 */
+}
+
+.section-02 .inner .item .text strong {
+    font-size: 40px;
+}
+
+.section-02 .inner .item .text p {
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.section-02 .inner .item:first-child .image {
+    order: 1;
+    /* .선택자 부여하고 오더값1로 하면 위치변경 가능 (display 있어야함) */
+    /* flex-direction: row-reverse; 아이템 순서 변경 */
+}
+
+.section-03 {
+    background-color: rgb(160, 241, 241);
+}
+
+.section-03 .inner {
+    max-width: 1440px;
+    width: calc(100% - 30px);
+    margin: 0 auto;
+
+}
+
+.section-03 .inner h2 {
+    font-size: 48px;
+    margin-bottom: 40px;
+}
+
+.section-03 .inner .list {
+    display: flex;
+    justify-content: space-between;
+}
+
+.section-03 .inner .list .item {
+    width: 24%;
+    position: relative;
+
+
+
+}
+
+
+.section-03 .inner .list .item a .image {
+    width: 100%;
+    height: 400px;
+}
+
+.section-03 .inner .list .item a .image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.section-03 .inner .list .item a .text {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background-color: rgba(61, 61, 61, 0.548);
+    color: rgb(243, 243, 243);
+    padding: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    flex-direction: column;
+    display: none;
+
+}
+
+.section-03 .inner .list .item:hover a .text {
+    display: flex
+}
+
+
+
+
+
+/* 화면 크기가 1024이하일때 스타일 변화 */
+@media screen and (max-width: 1024px) {
+    .section-01 {
+        padding: 80px 0;
+    }
+
+    .section-01 .inner .list {
+        flex-wrap: wrap;
+        row-gap: 40px;
+    }
+
+    .section-01 .inner .list .item {
+        width: 49%;
+    }
+}
+
+/* 1024px */
+
+@media screen and (max-width: 480px) {
+
+    .section-01 .inner h2 {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .section-01 .inner .list {
+        row-gap: 20px;
+    }
+
+    .section-01 .inner .list .item a .image {
+
+        height: 240px;
+    }
+
+
+
+}
+
+@media screen and (max-width: 1024px) {
+
+
+    .section-02 .inner .item {
+        flex-wrap: wrap;
+    }
+
+    .section-02 .inner .item:first-child .image {
+        order: 0;
+    }
+
+    .section-02 .inner .item .image img {
+        border-radius: 20px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .section-02 .inner .item .image img {
+        border-radius: 10px;
+    }
+
+    .section-02 .inner .item .text strong {
+        font-size: 24px;
+    }
+
+    .section-02 .inner .item .text p {
+        font-size: 18px;
+    }
+
+
+
+}
+
+@media screen and (max-width: 900px) {
+    .section-03 .inner .list {
+        flex-wrap: wrap;
+        row-gap: 24px;
+    }
+
+    .section-03 .inner .list .item {
+        width: 49%;
+
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+
+    .section-03 .inner .list .item {
+        width: 100%;
+    }
+
+    .section-03 .inner .list .item a .text {
+        position: static;
+        /* 옵션값 초기화 */
+        height: auto;
+        background-color: transparent;
+        color: black;
+        margin-top: 12px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-content: center;
+        text-align: center;
+        flex-direction: column;
+        display: none;
+
+
+    }
+
+    .section-03 .inner .list .item a .image {
+        height: 200px;
+    }
+
+    .section-03 .inner .list .item:hover a .text {
+        position: static;
+    }
+}

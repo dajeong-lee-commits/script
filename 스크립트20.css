@@ -1,0 +1,74 @@
+@charset "utf=8";
+@import url(reset.css);
+
+.header {
+    height: 100px;
+    background-color: rgb(255, 166, 106);
+    position: relative;
+}
+
+.header .inner {
+    max-width: 1280px;
+    width: calc(100% - 40px);
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header .inner .logo {}
+
+.header .inner .logo a {}
+
+.header .inner .gnb {
+    display: flex;
+}
+
+.header .inner .gnb>li {
+    position: relative;
+}
+
+.header .inner .gnb>li .depth-01 {
+    display: block;
+    line-height: 100px;
+    padding: 0 30px;
+}
+
+.header .inner .gnb>li .depth-02 {
+    width: 100%;
+    top: 100px;
+    left: 0;
+    position: absolute;
+    background-color: antiquewhite;
+    text-align: center;
+    border: 1px solid black;
+    display: none;
+    z-index: 99;
+}
+
+.header .inner .gnb>li .depth-02 li {}
+
+.header .inner .gnb>li .depth-02 li a {
+    display: block;
+    padding: 10px 20px;
+}
+
+.header .bg {
+    width: 100%;
+    height: 400px;
+    background-color: rgb(255, 245, 157);
+    position: absolute;
+    top: 100px;
+    left: 0;
+    display: none;
+
+
+}
+
+/* 접근성 홈페이지 제작 시 
+내용을 읽고, 눈에는 안보이도록 제작 */
+.header .bg span {
+    position: absolute;
+    left: -9999999px;
+}

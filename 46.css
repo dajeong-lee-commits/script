@@ -1,0 +1,85 @@
+@charset "utf-8";
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.box {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+p {
+    width: 300px;
+    border: 1px solid #333;
+}
+
+/* 글자 모양 */
+.box p:nth-child(1) {
+    font-style: italic; /* 이탤릭 */
+}/* font-style: normal (기본값) */
+
+
+/* 글자 선 표현 */
+.box p:nth-child(2) {
+    text-decoration: underline;
+}/* none, underline, overline, line-through */
+
+
+/* 글자 정렬 */
+.box p:nth-child(3) {
+    text-align: center;
+    /* 
+    left
+    center
+    right
+    justify(깔끔함, 대신 띄어쓰기 불규칙함) */ 
+}
+
+/* 글자 줄 간격(행간) */
+.box p:nth-child(4) {
+    line-height: 1.5; /* 숫자와 픽셀을 제일 많이 활용함, 1.3 ~1.8이 가독성 높음 */
+}
+/* 글자 좌우 간격(자간) */
+.box p:nth-child(5) {
+    letter-spacing: 5px;/* 글자사이 */
+    word-spacing: 10px;/* 단어사이 */
+}
+/* 글자 줄 바꿈 */
+.box p:nth-child(6) {
+    word-break: keep-all;
+    /* 글자가 단어별로 처리됨. 
+    break-all : 국문 기본값(글자 줄바꿈) 영문 기본값(단어 줄바꿈)
+    keep-all : 영문 기본값(단어 줄바꿈)*/
+}
+/*  */
+.box p:nth-child(7) {
+    writing-mode: vertical-rl;
+    /* vertical-lr
+       vertical-rl */
+
+}
+/* 글자 줄바꿈 안되게 설정 */
+.box p:nth-child(8) { 
+    white-space: nowrap;;
+
+}
+/* 말줄임표 */
+.box p:nth-child(9) {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+
+}

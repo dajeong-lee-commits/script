@@ -1,0 +1,29 @@
+@charset "utf-8";
+@import url('reset.css');
+
+
+.header {
+    background-color: #000000;
+}
+.header .inner {
+    display: flex;
+    justify-content: space-between;
+
+}
+.header .inner .logo {}
+.header .inner .logo a {
+
+}
+.header .inner .logo a img {}
+
+.header .inner .nav {}
+.header .inner .nav img {}
+
+.header .inner .reserve_btn {
+}
+.header .inner .reserve_btn a {
+    color: #ffffff;
+    display: block;
+    border: 1px solid #ffffff;
+    
+}

@@ -1,0 +1,109 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.header {
+    width: 1280px;
+    height: 100px;
+    background-color: skyblue;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    line-height: 100px;
+}
+
+.header .nav .gnb {
+    display: flex;
+    column-gap: 20px;
+}
+
+.header .util {
+    display: flex;
+    gap: 16px;
+
+}
+
+.main_visual {
+    height: 100vh;
+    /* 100vh 브라우저 보여지는 높이 전체 ex>50vh면 절반 */
+}
+
+.main_visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.section-01 {
+    margin-top: 160px;
+
+}
+
+.section-01 h2 {
+    width: 1280px;
+    margin: 0 auto;
+}
+
+
+.section-01 .list {
+    width: 1280px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.section-01 .list .item {
+    width: 400px;
+
+}
+
+.section-01 .list .item img {
+    width: 400px;
+    height: 400px;
+
+}
+
+
+
+.section-02 {
+    margin-top: 160px 0;
+}
+
+.section-02 h2 {
+    text-align: center;
+}
+
+.section-02 .list .item {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: rgb(255, 217, 168);
+    display: flex;
+    justify-content: center;
+    line-height: 300px;
+}    
+    
+ .section-02 .list {   
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.footer {
+
+}

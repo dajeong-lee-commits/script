@@ -1,0 +1,93 @@
+@charset "utf=8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.section-01 {
+    background: url(..img\밀리도서-3.jpg) center center / no-repeat cover;
+    padding: 164px 0 281px;
+}
+
+.section-01 .title {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.section-01 .title h1 {
+    font-size: 40px;
+    color: white; 
+    margin-bottom: 15px;
+}
+
+.section-01 .title p {
+    font-size: 16px;
+    margin-bottom: 65px;
+}
+
+.section-01 .list {
+    width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    align-content: center;
+    column-gap: 24px;
+
+    
+}
+
+.section-01 .list .item {
+    width: 464px;
+    height: 340px;
+    background-color: rgb(255, 255, 255);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 25px;
+    border-radius: 10px;
+}
+
+.section-01 .list .item .text {
+
+    flex-direction: column;
+}
+
+.section-01 .list .item .text strong {
+    height: 28px;
+    background-color: #D3785D;
+    color: white;
+    border-radius: 30px;
+    margin-bottom: 49px;
+    font-size: 14px;
+    padding: 0 12px;
+    line-height: 28px;
+    display: inline-block;
+}
+
+.section-01 .list .item .text h2 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.section-01 .list .item .text p {
+    font-size: 14px;
+}
+
+
+.section-01 .list .item img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+

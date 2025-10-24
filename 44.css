@@ -1,0 +1,74 @@
+@charset "utf-8";
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.form {
+    max-width: 800px;
+    width: calc(100% - 40px);
+    margin: 50px auto;
+    border: 1px solid #555;
+    padding: 20px;
+}
+
+.form .box label {
+    display: block;
+}
+
+.form .box input[type='text'], 
+.form .box input[type='password'] {
+    height: 50px;
+    width: 100%;
+    padding: 0 20px;
+    font-size: 20px;
+}
+
+.form .box input::placeholder {
+    font-size: 14px;
+    color: rgb(145, 98, 145);
+    }
+
+.form .box .input:focus {
+    /*outline: 3px solid red;
+    border: 0;첫번째 방법*/
+    outline: none;
+    border: 3px dashed red;
+    box-shadow: 0 0 10px pink;
+    /* 두번째 방법 */
+
+}
+
+.form .check ul {
+    display: flex;
+    gap: 12px;
+}
+
+.form .check ul li input {
+    display: none;
+}
+
+.form .check ul li label {
+    height: 40px;
+    padding: 0 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form .check ul li input:checked + label {
+    border: 1px solid tomato;
+}
+
+/* SVG 점과 선으로 이루어진 벡터이미지.
+축소, 확대를 해도 깨짐x
+로고 등 단순한 이미지에 적합 */

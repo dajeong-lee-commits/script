@@ -1,0 +1,64 @@
+@charset "utf-8";
+@import url('reset.css');
+
+.body {
+    height: 3000px;
+}
+
+.header {
+    height: 100px;
+    position: relative;
+    position: fixed;
+    width: 100%;
+}
+
+.header.active {
+    background-color: white;
+}
+
+.header .inner {
+    max-width: 1280px;
+    width: calc(100% - 32px);
+    height: 100%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+.header .inner .logo {
+    height: 40px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+
+}
+.header .inner .logo a {
+    height: 100%;
+    display: block;
+}
+.header .inner .logo img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.header .inner .nav {
+    
+}
+
+.header .inner .nav .gnb {
+    display: flex;
+    gap: 20px;
+}
+.header .inner .util {
+    display: flex;
+    gap: 20px;
+}
+
+.main .main_visual {
+
+}
+
+.main .main_visual img {}

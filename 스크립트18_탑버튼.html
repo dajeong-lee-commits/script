@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>탑버튼</title>
+    <link rel="stylesheet" href="css/스크립트18.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-MXe5EK5gyK+fbhwQy/dukwz9fw71HZcsM4KsyDBDTvMyjymkiO0M5qqU0lF4vqLI4VnKf1+DIKf1GM6RFkO8PA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+        </script>
+</head>
+<script>
+    window.onload = () => {
+        let topJavascript = document.querySelector('javascript');
+        let topJquery = document.$('.jquery');
+
+        topJavascript.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smmoth'
+            })
+        });/* 애니메이션 설정된 컴터에만 가능 */
+
+        //let topJquery = $('jquery') //.jquery
+        //var, let, const
+        // let text = '문자'/* 따옴표가 안붙으면 오류 */
+        //let number = 100
+        //let number2 = 200
+        //number + number2 => 300
+
+        //let numberText ='100'
+        //number + namberText 100100
+        //'', "" => 문자, 선택자
+        // 따옴표 사용하지 않는 것은> => 숫자, 변수명
+
+        //제이쿼리를 이용한 탑 버튼 구현
+        //cdn js
+        topJquery.on('click', function () {
+            $('html, body').animate({
+                scrollTop: 0
+            }, 1000);
+
+        })/* 컴퓨터 설정과 무관하게 가능 */
+
+    }
+</script>
+
+<body>
+    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Architecto repudiandae dignissimos ad libero, rerum
+        porro vel soluta debitis. Non iste tempore magnam quia ex adipisci quibusdam praesentium unde sit saepe.</p>
+
+    <div class="btn">
+        <button type="button" class="javascript">탑 자바스크립트</button>
+        <button type="button" class="jquery">탑 제이쿼리</button>
+
+    </div><!-- btn -->
+
+</body>
+
+</html>

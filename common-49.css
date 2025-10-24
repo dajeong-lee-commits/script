@@ -1,0 +1,8 @@
+@media screen and (max-width: 767px) {
+    :root {
+        --fontSize-heading1: 32px;
+
+        --margin-b-lg: 20px;
+        --margin-b-md: 16px;
+    }
+}

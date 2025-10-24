@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/43.css">
+</head>
+
+<body>
+
+    <form>
+        <h2>입력 양식 데이터 전송</h2>
+        <p>ID : <input type="text" name="id" id=""></p>
+        <p>PW : <input type="password" name="id" id=""></p>
+
+        <label for="form-name">이름</label>
+        <input type="text" name="name" id="form-name" required placeholder="이름을 입력해 주세요">
+
+        <textarea name="" id=""></textarea>
+        <!-- row="5" cols="20"
+         영문기준row =>5 세로줄수
+         cols 가ㅗㄹ 글자수 -->
+
+        <h3>당신의 강의실은 몇호입니까?</h3>
+        <div class="radio">
+            <label for="">1001호</label>
+            <input type="radio" name="classroom" value="room1" id="1">
+
+            <label for="">1002호</label>
+            <input type="radio" name="classroom" value="room2" id="2">
+
+            <label for="">1003호</label>
+            <input type="radio" name="classroom" value="room3" id="3" checked>
+
+            <label for="">1004호</label>
+            <input type="radio" name="classroom" value="room4" id="4">
+        </div><!-- .radio -->
+
+        <div class="check">
+            <h3>현재 관심을 가지고 있는 학습주제는 무엇입니까?</h3>
+            <label for="">html5</label>
+            <input type="checkbox" name="subject" value="html5" id="" checked>
+
+            <label for="">html5</label>
+            <input type="checkbox" name="subject" value="CSS3" id="">
+
+            <label for="">html5</label>
+            <input type="checkbox" name="subject" value="Javascript" id="">
+
+            <label for="">html5</label>
+            <input type="checkbox" name="subject" value="Jquery" id="">
+
+        </div><!-- .check -->
+
+        <div class="button">
+            <h3>button 태그 사용</h3>
+            <button type="button">버튼태그</button>
+            <!--(일반 버튼태그 사용시 submit(제출) 양식으로 간주되므로 button:button 활용하기)-->
+
+            <h3>input 태그 사용</h3>
+            <input type="button" value="input태그">
+            <!-- 사용빈도 해당 태그보다 위 button 태그가 더 높음 -->
+
+
+        </div><!-- .button -->
+        <div class="select">
+            <h3>관심있는 학습주제를 한가지 선택해주세요</h3>
+            <select name="subject" size="4" multiple>
+                <option value="1" selected>HTML</option>
+                <option value="2">css3</option>
+                <option value="3">Javascript</option>
+                <option value="4" selected>Jquery</option>
+            </select>
+
+        </div><!-- .seclect -->
+        <div class="select-link">
+            <h3>관련사이트</h3>
+            <select name="" id="" onchange="window.open(value, '_blank')">
+                <option value="">관련사이트</option>
+                <optgroup>
+                    <option value="https://www.naver.com/">네이버</option>
+                    <option value="https://www.gdweb.co.kr/main/">gdweb</option>
+                    <option value="https://www.w3schools.com/">w3school</option>
+                </optgroup>
+            </select>
+
+        </div><!-- .select-link -->
+
+        <h3>숫자 입력 폼</h3>
+        <input type="number" name="" id="">
+
+        <h3>날짜 양식</h3>
+        <input type="date" name="" id="" value="2025-01-01">
+
+        <h3>시간 양식</h3>
+        <input type="time" name="" id="" value="09:00">
+
+        <h3>색상선택 양식</h3>
+        <input type="color" name="" id="" value="#ff0000">
+
+        <input type="submit" value="전송">
+        <input type="reset" value="다시작성">
+
+
+
+
+
+    </form>
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,139 @@
+@charset "utf=8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+*li {
+    list-style: none;
+}
+
+*a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+
+section {
+    background-color: rgb(177, 241, 211);
+    margin: 50px 0;
+    padding: 50px;
+}
+
+section h2 {
+    margin-bottom: 40px;
+
+}
+
+section .list {
+    background-color: cornflowerblue;
+}
+
+section .list .item {
+    background-color: rgb(251, 255, 197);
+    border: 1px solid black;
+}
+
+.flex-01 .list {
+    display: flex;
+    justify-content: space-between;
+    /* center 
+    flex-end, 
+    flex-start(기본값)
+    space-around
+    space-evenly
+    space-between */
+}
+
+.flex-02 .list {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    /* center
+    flex-start
+    flex-end */
+}
+
+.flex-02 .list .item:first-child { /* item의 첫번째 자식값 이라는 뜻 */
+    height: 300px;
+}
+
+.flex-02 .list .item:nth-child(2) { /* item의 두번째 자식값 이라는 뜻 */
+    height: 200px;
+}
+
+.flex-02 .list .item:nth-child(3) {
+    height: 100px;
+}
+
+.flex-03 .list {
+    height: 300px;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: space-between;
+    /* center 
+    flex-end
+    flex-start(기본값)
+    space-around
+    space-evenly
+    space-between */
+}
+
+.flex-03 .list .item {
+    width: 100%;
+}
+
+.flex-04 .list {
+    display: flex;
+}
+
+.flex-04 .list .item:first-child {
+    order: 1;
+}
+
+
+.flex-04 .list .item:last-child {
+    order: -1;
+}
+
+.flex-05 .list {
+    display: flex;
+    height: 300px;
+    flex-direction: column;
+    justify-content: space-between;
+    /* justify-content : 수직(세로)정렬
+    align-content : 수평(가로)정렬 */
+}
+
+.section-02 .inner {
+    display: flex;
+}
+
+.cj {
+    width: 350px;
+    height: 450px;
+    background-color: rgb(230, 227, 227);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    color: rgb(0, 83, 42);  
+}
+
+.cj strong {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+    align-content: center;
+}
+
+.cj .div {
+    display: flex;
+    
+
+}

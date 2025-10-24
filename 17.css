@@ -1,0 +1,77 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;/* 여기까지 패시브 */
+}
+
+.section {
+    width: 1920px;
+    height: 1072px;
+    background-color: #ffffff;
+}
+
+
+.section .inner {
+    width: 1280px;
+    margin: 160px auto;
+}
+
+.section .inner h2 {
+    font-size: 70px;
+    margin-bottom: 40px;
+}
+
+.section .inner .list {
+    width: 1280px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.section .inner .list .left {
+    width: 627px;
+    height: 627px;
+    display: flex;
+
+}
+
+.section .inner .list .right {
+    display: flex;
+    flex-wrap: wrap;
+    /* flex 적용 되있어야 사용 가능 */
+    width: 626px;
+    justify-content: space-between;
+    /* flex 적용 되있어야 사용 가능 */
+    row-gap: 30px;
+    /* flex 적용 되있어야 사용 가능 */
+
+}
+
+.section .inner .list .right .item {
+    width: 299px;
+    height: 299px;
+}
+
+.section .inner .list .left .item img {
+    width: 100%;
+    /* 이미지는 크기영향 안받아서 별도로 무조건 100%설정값 줘야함 */
+    height: 100%;
+    object-fit: cover;
+
+}
+
+.section .inner .list .right .item img {
+    width: 100%;
+    height: 100%;
+
+}

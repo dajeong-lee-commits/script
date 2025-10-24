@@ -1,0 +1,56 @@
+@charset "utf-8";
+@import url('reset.css');
+
+html,
+body {
+    font-size: 10px;
+}
+
+/* .text {
+    width: 400px;
+    font-size: 3rem;
+    padding: 2rem;
+    background-color: antiquewhite;
+} */
+
+@media screen and (max-width: 960px) {
+    html, body {
+        font-size: 8px;
+    }
+}
+
+.text {
+    width: 40rem;
+    font-size: 3rem;
+    padding: 2rem;
+    background-color: antiquewhite;
+} 
+
+.title {
+    margin-top: 100px;
+}
+.title h2 {
+    font-size: 6rem;
+    font-weight: bold;
+    margin-bottom: 2rem;
+
+}
+
+.title p {
+    font-size: 2rem;
+}
+
+@media screen and (max-width: 480px) {
+    html,
+    body {
+        font-size: 37.5%;
+    }
+
+    .title h2 {
+        font-size: 2.33rem;/* 14px, 14/6 => 2.33% */
+    }
+    .title p {
+        font-size: 2rem;
+    }
+
+}

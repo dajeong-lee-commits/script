@@ -1,0 +1,188 @@
+@charset "utf-8";
+
+@font-face {
+    font-family: 'pretendard';
+    src: url('../font/pretendard/Pretendard-Bold.woff2') format('woff2'),
+        url('../font/pretendard/Pretendard-Bold.woff') format('woff'),
+        url('../font/pretendard/Pretendard-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'pretendard';
+    src: url('../font/pretendard/Pretendard-ExtraBold.woff2') format('woff2'),
+        url('../font/pretendard/Pretendard-ExtraBold.woff') format('woff'),
+        url('../font/pretendard/Pretendard-ExtraBold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'pretendard';
+    src: url('../font/pretendard/Pretendard-ExtraLight.woff2') format('woff2'),
+        url('../font/pretendard/Pretendard-ExtraLight.woff') format('woff'),
+        url('../font/pretendard/Pretendard-ExtraLight.ttf') format('truetype');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'pretendard';
+    src: url('../font/pretendard/Pretendard-Light.woff2') format('woff2'),
+        url('../font/pretendard/Pretendard-Light.woff') format('woff'),
+        url('../font/pretendard/Pretendard-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'pretendard';
+    src: url('../font/pretendard/Pretendard-Medium.woff2') format('woff2'),
+        url('../font/pretendard/Pretendard-Medium.woff') format('woff'),
+        url('../font/pretendard/Pretendard-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'pretendard';
+    src: url('../font/pretendard/Pretendard-Regular.woff2') format('woff2'),
+        url('../font/pretendard/Pretendard-Regular.woff') format('woff'),
+        url('../font/pretendard/Pretendard-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'pretendard';
+    src: url('../font/pretendard/Pretendard-SemiBold.woff2') format('woff2'),
+        url('../font/pretendard/Pretendard-SemiBold.woff') format('woff'),
+        url('../font/pretendard/Pretendard-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'pretendard';
+    src: url('../font/pretendard/Pretendard-Black.woff2') format('woff2'),
+        url('../font/pretendard/Pretendard-Black.woff') format('woff'),
+        url('../font/pretendard/Pretendard-Black.ttf') format('truetype');
+    font-weight: 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'pretendard';
+    src: url('../font/pretendard/Pretendard-Thin.woff2') format('woff2'),
+        url('../font/pretendard/Pretendard-Thin.woff') format('woff'),
+        url('../font/pretendard/Pretendard-Thin.ttf') format('truetype');
+    font-weight: 100;
+    font-style: normal;
+    font-display: swap;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+strong,
+span {
+    font-weight: inherit;
+}
+
+body {
+    font-family: 'pretendard';
+    font-weight: 400;
+    color: #333;
+}
+
+.section {
+    width: 1920px;
+    height: 803px;
+    background-color: #F1F1F1;
+    padding: 160px  320px;
+}
+
+.section .inner {
+    width: 1279px;
+    margin: 0 auto;
+}
+
+.section .inner .title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.section .inner .title h2 {
+    font-size: 45px;
+    font-weight: 700;
+}
+
+.section .inner .title h3 {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.section .inner .list {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 30px;
+}
+
+.section .inner .list .item {
+    display: flex;
+}
+
+.section .inner .list .item .text {
+    text-align: left;
+    margin-left: 30px;
+    align-content: center;
+}
+
+.section .inner .list .item .text strong {
+    font-size: 20px;                                    
+    font-weight: 700;
+
+}
+
+.section .inner .list .item .text h4 {
+    font-size: 16px;
+    margin-bottom: 60px;
+}
+
+.section .inner .list .item .text span {
+    font-size: 16px;
+}
+
+.section .inner .list .item img {
+    width: 189px;
+    height: 189px;
+    object-fit: cover;
+}

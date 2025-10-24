@@ -1,0 +1,60 @@
+@charset "utf-8";
+*{
+    margin: 0;
+    padding: 0;
+}
+.section-01 {
+    background-color: #ffffff;
+    width:1920px;
+    height:1078px;
+    padding: 160px 240px;
+}
+
+.section-01 .inner {
+    width: 1440px;    
+    margin: 160 auto;
+}
+
+.section-01 .inner h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.section-01 .inner .list {
+    display: flex;
+    flex-wrap: wrap; /* 두줄로 병렬처리 */
+    justify-content: space-between;
+    row-gap: 40px;/* margin-bottom은 필요없는 2열에 여백이 생겨서 그대신 row gap을 사용*/
+}
+
+.section-01 .inner .list .item  {
+    width: 321px;
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden; /* 넘치는 이미지 영역 가려줌 (클리핑마스크 느낌?) */
+}
+
+.section-01 .inner .list .item p {
+    width: 100%; /* 100%는 부모 영역값이랑 동일하게 라는 뜻 */
+    font-size: 24px;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    color: #ffffff;
+    background: #000000;
+    background: linear-gradient(360deg,rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0) 100%);
+    padding: 20px 20px;
+}
+
+.section-01 .inner .list .item img {
+    width: 321px;
+    height: 321px;
+    display: block;/* 이미지 원본 자체 여백이 있을때 이용 */
+    object-fit: cover; 
+
+
+
+
+
+}

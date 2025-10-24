@@ -1,0 +1,41 @@
+@charset "utf-8";
+@import url(reset.css);
+
+.cursor {
+    width: 70px;
+    height: 70px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.cursor .in {
+    width: 100%;
+    height: 100%;
+    background-color: rgb(166, 128, 255);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    transform: scale(0);
+    transition: 0.5s;
+}
+
+.cursor.active .in {
+    transform: scale(1);
+}
+
+.header {
+    height: 100px;
+    background-color: rgb(231, 206, 255);
+}
+
+img {
+    width: 500px;
+    margin: 100px auto;
+    display: block;
+    cursor: none;
+}
